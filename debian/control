@@ -18,6 +18,9 @@ Architecture: any
 Depends: flatpak, ${misc:Depends}
 Replaces: noise
 Description: Music player for elementary OS.
+ Quickly queue up and listen to your local music files
+ without any extra frills. See embedded album artwork.
+ Control playback with media keys or in the system audio indicator.
 
 Package: noise
 Architecture: any
