@@ -16,7 +16,8 @@ Homepage: https://github.com/elementary/music
 Package: io.elementary.music
 Architecture: any
 Depends: flatpak, ${misc:Depends}
-Replaces: noise
+Breaks: noise (<< 6.9.9~)
+Replaces: noise (<< 6.9.9~)
 Description: Music player for elementary OS.
  Quickly queue up and listen to your local music files
  without any extra frills. See embedded album artwork.
